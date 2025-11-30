@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "minwipro\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "d:\\miniwipro\\miniwipro\\lib\\mysql-connector-j-9.5.0.jar"
+    ]
+}
